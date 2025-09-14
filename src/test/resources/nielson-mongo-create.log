@@ -1,0 +1,111 @@
+16:45:46: Executing ':org.uol.fp.scripts.MongoDocCreator.main()'…
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :org.uol.fp.scripts.MongoDocCreator.main()
+About to insert 82 documents into classic_music_meta.works
+16:45:46.610 [main] INFO org.mongodb.driver.client -- MongoClient with metadata {"application": {"name": "free-cluster"}, "driver": {"name": "mongo-java-driver|sync", "version": "4.11.1"}, "os": {"type": "Darwin", "name": "Mac OS X", "architecture": "aarch64", "version": "15.6.1"}, "platform": "Java/Azul Systems, Inc./17.0.15+6-LTS"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=MongoCredential{mechanism=null, userName='kimi', source='admin', password=<hidden>, mechanismProperties=<hidden>}, transportSettings=null, streamFactoryFactory=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@48524010, com.mongodb.Jep395RecordCodecProvider@4b168fa9, com.mongodb.KotlinCodecProvider@1a84f40f]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvHost=free-cluster.mlr4tcm.mongodb.net, srvServiceName=mongodb, mode=MULTIPLE, requiredClusterType=REPLICA_SET, requiredReplicaSetName='atlas-kqvwid-shard-0', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=true, invalidHostNameAllowed=false, context=null}, applicationName='free-cluster', compressorList=[], uuidRepresentation=UNSPECIFIED, serverApi=ServerApi{version=V1, deprecationErrors=null, strict=null}, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null}
+Successfully connected to MongoDB!
+16:45:46.728 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-srv-free-cluster.mlr4tcm.mongodb.net] INFO org.mongodb.driver.cluster -- Adding discovered server ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017 to client view of cluster
+16:45:46.738 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-srv-free-cluster.mlr4tcm.mongodb.net] INFO org.mongodb.driver.cluster -- Adding discovered server ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017 to client view of cluster
+16:45:46.739 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-srv-free-cluster.mlr4tcm.mongodb.net] INFO org.mongodb.driver.cluster -- Adding discovered server ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017 to client view of cluster
+16:45:47.051 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017] INFO org.mongodb.driver.cluster -- Monitor thread successfully connected to server with description ServerDescription{address=ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=121753667, setName='atlas-kqvwid-shard-0', canonicalAddress=ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017, hosts=[ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017], passives=[], arbiters=[], primary='ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='apne1-az4'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_NORTHEAST_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=1, topologyVersion=TopologyVersion{processId=68b884019aa5de7f11ae48db, counter=4}, lastWriteDate=Sun Sep 07 16:45:44 JST 2025, lastUpdateTimeNanos=298812978716833}
+16:45:47.051 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017] INFO org.mongodb.driver.cluster -- Monitor thread successfully connected to server with description ServerDescription{address=ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=84566625, setName='atlas-kqvwid-shard-0', canonicalAddress=ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017, hosts=[ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017], passives=[], arbiters=[], primary='ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='apne1-az1'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_NORTHEAST_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=1, topologyVersion=TopologyVersion{processId=68b8845d1aa4e2ecb87e2d72, counter=3}, lastWriteDate=Sun Sep 07 16:45:44 JST 2025, lastUpdateTimeNanos=298812978716791}
+16:45:47.089 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017] INFO org.mongodb.driver.cluster -- Monitor thread successfully connected to server with description ServerDescription{address=ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017, type=REPLICA_SET_PRIMARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=69334833, setName='atlas-kqvwid-shard-0', canonicalAddress=ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017, hosts=[ac-qvfotmw-shard-00-01.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017, ac-qvfotmw-shard-00-00.mlr4tcm.mongodb.net:27017], passives=[], arbiters=[], primary='ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='apne1-az2'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_NORTHEAST_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=7fffffff000000000000001e, setVersion=1, topologyVersion=TopologyVersion{processId=68b8842f808447a6113a2dce, counter=6}, lastWriteDate=Sun Sep 07 16:45:44 JST 2025, lastUpdateTimeNanos=298813021724666}
+16:45:47.091 [cluster-ClusterId{value='68bd382aa1687f4b31338f49', description='free-cluster'}-ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017] INFO org.mongodb.driver.cluster -- Discovered replica set primary ac-qvfotmw-shard-00-02.mlr4tcm.mongodb.net:27017 with max election id 7fffffff000000000000001e and max set version 1
+Inserted 1/82
+Inserted 2/82
+Inserted 3/82
+Inserted 4/82
+Inserted 5/82
+Inserted 6/82
+Inserted 7/82
+Inserted 8/82
+Inserted 9/82
+Inserted 10/82
+Inserted 11/82
+Inserted 12/82
+Inserted 13/82
+Inserted 14/82
+Inserted 15/82
+Inserted 16/82
+Inserted 17/82
+Inserted 18/82
+Inserted 19/82
+Inserted 20/82
+Inserted 21/82
+Inserted 22/82
+Inserted 23/82
+Inserted 24/82
+Inserted 25/82
+Inserted 26/82
+Inserted 27/82
+Inserted 28/82
+Inserted 29/82
+Inserted 30/82
+Inserted 31/82
+Inserted 32/82
+Inserted 33/82
+Inserted 34/82
+Inserted 35/82
+Inserted 36/82
+Inserted 37/82
+Inserted 38/82
+Inserted 39/82
+Inserted 40/82
+Inserted 41/82
+Inserted 42/82
+Inserted 43/82
+Inserted 44/82
+Inserted 45/82
+Inserted 46/82
+Inserted 47/82
+Inserted 48/82
+Inserted 49/82
+Inserted 50/82
+Inserted 51/82
+Inserted 52/82
+Inserted 53/82
+Inserted 54/82
+Inserted 55/82
+Inserted 56/82
+Inserted 57/82
+Inserted 58/82
+Inserted 59/82
+Inserted 60/82
+Inserted 61/82
+Inserted 62/82
+Inserted 63/82
+Inserted 64/82
+Inserted 65/82
+Inserted 66/82
+Inserted 67/82
+Inserted 68/82
+Inserted 69/82
+Inserted 70/82
+Inserted 71/82
+Inserted 72/82
+Inserted 73/82
+Inserted 74/82
+Inserted 75/82
+Inserted 76/82
+Inserted 77/82
+Inserted 78/82
+Inserted 79/82
+Inserted 80/82
+Inserted 81/82
+Inserted 82/82
+
+[Incubating] Problems report is available at: file:///Users/kimi-/IdeaProjects/classical-music-metadata/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 40s
+3 actionable tasks: 1 executed, 2 up-to-date
+16:46:26: Execution finished ':org.uol.fp.scripts.MongoDocCreator.main()'.

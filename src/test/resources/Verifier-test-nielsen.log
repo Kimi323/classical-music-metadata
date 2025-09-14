@@ -1,0 +1,110 @@
+11:19:25: Executing ':org.uol.fp.scripts.MeiBatchVerifier.main()'…
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :org.uol.fp.scripts.MeiBatchVerifier.main()
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0004.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0007.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0012.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0017.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0025.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0026.xml, empty fields: [creation]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0027.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0028.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0029.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0030.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0031.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0032.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0033.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0034.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0035.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0036.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0037.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0038.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0039.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0040.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0041.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0042.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0043.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0044.xml, empty fields: [performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0045.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0046.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0047.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0048.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0049.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0050.xml OK
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0051.xml, error message: 途中でファイルの末尾に達しました。
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0052.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0053.xml, empty fields: [performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0054.xml, empty fields: [creation, performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0055.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0056.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0057.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0058.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0059.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0060.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0061.xml, empty fields: [creation, performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0062.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0063.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0064.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0065.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0066.xml, empty fields: [performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0067.xml, empty fields: [creation]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0068.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0069.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0070.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0071.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0072.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0073.xml, empty fields: [creation, performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0074.xml, empty fields: [performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0075.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0076.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0077.xml, empty fields: [performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0078.xml, empty fields: [creation, performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0079.xml, empty fields: [creation, performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0080.xml, empty fields: [creation, performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0081.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0082.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0083.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0084.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0085.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0086.xml, empty fields: [creation]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0087.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0088.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0089.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0090.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0091.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0092.xml OK
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0093.xml, empty fields: [creation, performances]
+Empty fields found. Url: https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0094.xml, empty fields: [performances]
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0095.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0096.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0097.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0098.xml OK
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0099.xml OK
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0351.xml, error message: For input string: "1907-02-09"
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0405.xml OK
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0413.xml, error message: For input string: "1920-05-13"
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0414.xml, error message: 途中でファイルの末尾に達しました。
+https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0415.xml OK
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0416.xml, error message: 途中でファイルの末尾に達しました。
+Error when converting https://www.kb.dk/dcm/cnw/download_xml.xq?doc=cnw0418.xml, error message: 途中でファイルの末尾に達しました。
+
+--- Summary ---
+Count of URLs successful: 53
+Count of URLs has empty fields: 27
+Count of URLs has error: 6
+
+[Incubating] Problems report is available at: file:///Users/kimi-/IdeaProjects/classical-music-metadata/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 35s
+3 actionable tasks: 1 executed, 2 up-to-date
+11:20:01: Execution finished ':org.uol.fp.scripts.MeiBatchVerifier.main()'.

@@ -1,0 +1,76 @@
+9:35:42: Executing ':org.uol.fp.scripts.MeiBatchVerifier.main()'…
+
+Starting Gradle Daemon...
+Gradle Daemon started in 663 ms
+> Task :compileJava
+> Task :processResources UP-TO-DATE
+> Task :classes
+
+> Task :org.uol.fp.scripts.MeiBatchVerifier.main()
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_3symphonischedichtungen.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_IASG.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_airanddance.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_appalachia1896.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_asongbeforesunrise.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_briggfair.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_capriceelegy.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_celloconc.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_danceforharpsichord.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_dancerhapsody1.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_dancerhapsody2.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_doubleconc.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_eventyr.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_fantasticdance.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_fivepianopieces.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_florida.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_hiawatha.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_idylledeprintemps.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_irmelinprelude.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_laquadroone.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_lebenstanz.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_legende.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_marchecaprice.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_northcountrysketches.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_onhearingfirstcuckoo.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_overthehills.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_paaviddernesymphpoem.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_paris.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_petitesuite.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_pianoconc.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_poemoflifeandlove.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_romancecello.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_scherzo.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_sonatacello.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_sonatainb.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_sonatano1.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_sonatano2.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_sonatano3.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_songofsummer.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_springmorning.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_stringquartet.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_suitedetroismorceaux.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_suiteviolinorchestra.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_summerevening.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_summernight.xml, empty fields: [performances]
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_threepreludes.xml, empty fields: [performances]
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_twopiecessmallorch.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_violinconc.xml OK
+https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_winternight.xml OK
+Empty fields found. Url: https://delius.music.ox.ac.uk/catalogue/download_xml.html?doc=delius_zumcarnivalpolka.xml, empty fields: [performances]
+
+--- Summary ---
+Count of URLs successful: 42
+Count of URLs has empty fields: 8
+Count of URLs has error: 0
+
+[Incubating] Problems report is available at: file:///Users/kimi-/IdeaProjects/classical-music-metadata/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 22s
+3 actionable tasks: 2 executed, 1 up-to-date
+9:36:05: Execution finished ':org.uol.fp.scripts.MeiBatchVerifier.main()'.

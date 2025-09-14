@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Classical Music Search</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+          background-color: #f5f5f5;
+        }
+        .sidebar {
+          background-color: #dbe8df;
+          min-height: 100vh;
+          padding: 20px;
+        }
+        .result-card {
+          background-color: #b9cdc0;
+          border: 1px solid #000;
+          margin-bottom: 10px;
+        }
+        .work-id {
+          background-color: #001f4d;
+          color: white;
+          padding: 10px;
+        }
+        .work-title {
+          font-weight: bold;
+        }
+        .genre-tag {
+          background-color: #666;
+          color: white;
+          padding: 2px 8px;
+          border-radius: 5px;
+          margin-right: 10px;
+        }
+        .form-check {
+            margin-left: 30px;
+        }
+        .btn {
+            margin: 10px;
+        }
+        #app-name {
+            color: royalblue;
+        }
+        tr.clickable-row {
+            cursor: pointer;
+        }
+        tr.clickable-row:hover {
+            background-color: #f0f0f0;
+        }
+
+        #performanceModalLabel {
+            color: royalblue;
+        }
+
+        th.asc::after {
+          content: " ▲";
+          font-size: 0.8em;
+        }
+        th.desc::after {
+          content: " ▼";
+          font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3 sidebar">
+            <h5 id="app-name">~ Classical Music Metadata System ~</h5>
+            <h6>Title</h6>
+            <input type="text" class="form-control mb-2" id="title" placeholder="">
+
+            <h6>Composer</h6>
+            <input type="text" class="form-control mb-2" id="composer" placeholder="">
+
+            <div class="d-flex align-items-center mb-2">
+                Creation Start<input type="number" class="form-control me-2" id="startYear" placeholder="yyyy" style="width: 90px;">
+                Creation End<input type="number" class="form-control ms-2" id="endYear" placeholder="yyyy" style="width: 90px;">
+            </div>
+
+            <!-- Genre multi selection -->
+            <h6 class="mt-4">Genre</h6>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreIncidental" value="Incidental music">
+                <label class="form-check-label" for="genreIncidental">Incidental music</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreSymphony" value="Symphony">
+                <label class="form-check-label" for="genreSymphony">Symphony</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreConcerto" value="Concerto">
+                <label class="form-check-label" for="genreConcerto">Concerto</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreOrchestra" value="Orchestral music">
+                <label class="form-check-label" for="genreOrchestra">Orchestral music</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreChamber" value="Chamber music">
+                <label class="form-check-label" for="genreChamber">Chamber music</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreKeyboard" value="Keyboard music">
+                <label class="form-check-label" for="genreKeyboard">Keyboard music</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="genre" id="genreSong" value="Song">
+                <label class="form-check-label" for="genreSong">Song</label>
+            </div>
+            <hr>
+            <!-- Performance -->
+            <h6>Performance</h6>
+            Date<input type="text" class="form-control mb-2" id="performanceDate" placeholder="yyyy or yyyy-mm or full date">
+            Venue<input type="text" class="form-control mb-2" id="performanceVenue" placeholder="i.e. The Royal Theatre">
+            Place<input type="text" class="form-control mb-2" id="performancePlace" placeholder="i.e. Copenhagen">
+
+            <button class="btn btn-danger" onclick="location.reload()">Reset</button>
+            <button class="btn btn-success" onclick="search()">Search</button>
+        </div>
+
+        <!-- Results -->
+        <div class="col-md-9 p-4">
+            <div class="mb-3">
+                <span id="statusMessage">Found 0 works.</span>
+            </div>
+<!--            <table class="table table-bordered table-striped d-none" id="resultTable">-->
+<!--                <thead class="table-dark">-->
+<!--                <tr>-->
+<!--                    <th>Title</th>-->
+<!--                    <th>Composer</th>-->
+<!--                    <th>creation start</th>-->
+<!--                    <th>creation end</th>-->
+<!--                    <th>Genre</th>-->
+<!--                </tr>-->
+<!--                </thead>-->
+<!--                <tbody id="resultBody"></tbody>-->
+<!--            </table>-->
+            <table class="table table-bordered table-striped d-none" id="resultTable">
+                <thead class="table-dark">
+                <tr>
+                    <th data-sort="string">Title</th>
+                    <th data-sort="string">Composer</th>
+                    <th data-sort="number">creation start</th>
+                    <th data-sort="number">creation end</th>
+                    <th data-sort="string">Genre</th>
+                </tr>
+                </thead>
+                <tbody id="resultBody"></tbody>
+            </table>
+
+            <!-- Performance Modal -->
+            <div class="modal fade" id="performanceModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="performanceModalLabel">Performances</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <!-- Search box -->
+                            <div class="mb-3">
+                                <input type="text" id="performanceSearch" class="form-control" placeholder="Search any keyword...">
+                            </div>
+                            <table class="table table-striped" id="performanceTable">
+                                <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Venue</th>
+                                    <th>Place</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <!-- Filled dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let lastSearchResults = []; // keep the last search results for row click
+
+    function search() {
+        const title = document.querySelector('#title').value.trim();
+        const composer = document.querySelector('#composer').value.trim();
+        const startYear = document.querySelector('#startYear').value.trim();
+        const endYear = document.querySelector('#endYear').value.trim();
+
+        // Collect checked genres
+        const selectedGenres = Array.from(document.querySelectorAll('input[name="genre"]:checked'))
+                                .map(cb => cb.value);
+
+        // Collect performance fields
+        const performanceDate = document.querySelector('#performanceDate').value.trim();
+        const performanceVenue = document.querySelector('#performanceVenue').value.trim();
+        const performancePlace = document.querySelector('#performancePlace').value.trim();
+
+        // Build query params
+        const params = new URLSearchParams();
+        if (title) params.append("title", title);
+        if (composer) params.append("composer", composer);
+        if (startYear) params.append("startYear", startYear);
+        if (endYear) params.append("endYear", endYear);
+        selectedGenres.forEach(g => params.append("genre", g));
+        if (performanceDate) params.append("performanceDate", performanceDate);
+        if (performanceVenue) params.append("performanceVenue", performanceVenue);
+        if (performancePlace) params.append("performancePlace", performancePlace);
+
+        if (!title && !composer && !startYear && !endYear &&
+            selectedGenres.length === 0 &&
+            !performanceDate && !performanceVenue && !performancePlace) {
+            alert("Please specify at least one search criteria");
+            return;
+        }
+
+        history.pushState({}, "", "home.html?" + params.toString());
+
+        const url = `http://localhost:8080/api/search?${params.toString()}`;
+
+        fetch(url).then(res => res.json()).then(data => {
+            lastSearchResults = data; // save for later row clicks
+            const statusMessage = document.getElementById('statusMessage');
+            const table = document.getElementById('resultTable');
+            const tbody = document.getElementById('resultBody');
+            tbody.innerHTML = '';
+
+            if (data.length === 0) {
+                statusMessage.textContent = "No results found";
+                tbody.innerHTML = `<tr><td colspan="5">No results found</td></tr>`;
+            } else {
+                statusMessage.textContent = `Found ${data.length} works. Click on column header to sort.`;
+                data.forEach(item => {
+                    const row = `<tr class="clickable-row" data-id="${item.id}">
+                        <td>${getTitle(item.titles)}</td>
+                        <td>${item.composer ?? 'unknown'}</td>
+                        <td>${item.creation?.start ?? 'unknown'}</td>
+                        <td>${item.creation?.end ?? 'unknown'}</td>
+                        <td>${(item.classification || []).join(", ")}</td>
+                    </tr>`;
+                    tbody.insertAdjacentHTML('beforeend', row);
+                });
+            }
+            table.classList.remove('d-none');
+        });
+    }
+
+    // Row click -> load performances into modal from lastSearchResults
+    document.addEventListener("click", function(e) {
+        const row = e.target.closest("tr.clickable-row");
+        if (!row) return;
+
+        const workId = row.getAttribute("data-id");
+        if (!workId) return;
+
+        const work = lastSearchResults.find(w => w.id === workId);
+        if (!work) return;
+
+        const tbody = document.querySelector("#performanceTable tbody");
+        tbody.innerHTML = "";
+
+        if (!work.performances || work.performances.length === 0) {
+            tbody.innerHTML = "<tr><td colspan='3'>No performances found</td></tr>";
+        } else {
+            work.performances.forEach(perf => {
+                const tr = `<tr>
+                    <td>${displayValue(perf.date)}</td>
+                    <td>${displayValue(perf.venue)}</td>
+                    <td>${displayValue(perf.place)}</td>
+                </tr>`;
+                tbody.insertAdjacentHTML('beforeend', tr);
+            });
+        }
+
+        new bootstrap.Modal(document.getElementById("performanceModal")).show();
+    });
+
+    // filter for performance modal
+    document.addEventListener("input", function(e) {
+        if (e.target.id === "performanceSearch") {
+            const filter = e.target.value.toLowerCase();
+            const rows = document.querySelectorAll("#performanceTable tbody tr");
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(filter) ? "" : "none";
+            });
+        }
+    });
+
+    // Sorting for main result table
+    document.addEventListener("click", function(e) {
+        const th = e.target.closest("th[data-sort]");
+        if (!th) return;
+
+        const table = th.closest("table");
+        const tbody = table.querySelector("tbody");
+        const index = Array.from(th.parentNode.children).indexOf(th);
+        const type = th.getAttribute("data-sort");
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        const asc = !th.classList.contains("asc");
+
+        // Clear other headers’ sort indicators
+        th.parentNode.querySelectorAll("th").forEach(h => h.classList.remove("asc", "desc"));
+
+        // Add indicator class
+        th.classList.toggle("asc", asc);
+        th.classList.toggle("desc", !asc);
+
+        rows.sort((a, b) => {
+            let aText = a.children[index].innerText.trim();
+            let bText = b.children[index].innerText.trim();
+
+            if (type === "number") {
+                aText = parseInt(aText) || 0;
+                bText = parseInt(bText) || 0;
+            } else {
+                aText = aText.toLowerCase();
+                bText = bText.toLowerCase();
+            }
+
+            if (aText < bText) return asc ? -1 : 1;
+            if (aText > bText) return asc ? 1 : -1;
+            return 0;
+        });
+
+        // Re-attach sorted rows
+        rows.forEach(r => tbody.appendChild(r));
+    });
+
+    function getTitle(titles) {
+      return titles.en || titles.de || titles.fr || titles.it || Object.values(titles)[0] || "Untitled";
+    }
+
+    function displayValue(value) {
+        return (value && value.trim() !== "") ? value : "unknown";
+    }
+
+    window.onload = function() {
+        document.getElementById('statusMessage').textContent = "Please specify search criteria";
+    };
+</script>
+
+</body>
+</html>

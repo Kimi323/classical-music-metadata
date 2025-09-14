@@ -1,0 +1,22 @@
+{
+  "titles": {
+    "de": "3 Symphonische Dichtungen",
+    "en": "Three Small Tone Poems"
+  },
+  "composer": "Frederick Delius",
+  "classification": [
+    "Instrumental music",
+    "Orchestral music"
+  ],
+  "creation": {
+    "start": 1889,
+    "end": 1890
+  },
+  "performances": [
+    {
+      "date": "1946-11-18",
+      "venue": "Central Hall, Westminster",
+      "place": "London"
+    }
+  ]
+}

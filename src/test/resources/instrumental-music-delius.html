@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Catalogue of the Works of Frederick Delius</title>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml;charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <link rel="icon" type="image/vnd.microsoft.icon" href="favicon.ico">
+    <link type="text/css" href="/project/resources/css/dcm.css" rel="stylesheet">
+    <link type="text/css" href="/project/resources/css/collection.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/project/resources/css/public_list_style.css">
+    <link href="/project/resources/js/jquery/css/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <link href="/project/resources/js/jquery/css/style.css" rel="stylesheet" type="text/css">
+    <link type="text/css" href="/project/resources/css/delius_public.css" rel="stylesheet">
+    <script type="text/javascript" src="/project/resources/js/confirm.js">
+        //
+    </script><!-- What's this for?
+    <script type="text/javascript" src="resources/js/swap_num_type.js">
+      //
+    </script>-->
+    <script type="text/javascript" src="/project/resources/js/checkbox.js">
+        //
+    </script>
+    <script type="text/javascript" src="/project/resources/js/publishing.js">
+        //
+    </script>
+    <script type="text/javascript" src="/project/resources/js/jquery/js/jquery-1.9.1.js">
+        //
+    </script>
+    <script type="text/javascript" src="/project/resources/js/jquery/js/jquery-ui-1.10.3.custom.js">
+        //
+    </script>
+    <script type="text/javascript" src="/project/resources/js/jquery/slider.js">
+        //
+    </script><!--<script type="text/javascript" src="js/google_analytics.js">
+    //
+    </script>-->
+</head>
+<body class="list_files" role="document">
+<div id="header" role="banner">
+    <div id="skiptocontent"><a href="#main">skip to main content</a></div>
+    <div class="kb_logo"><a href="http://www.ox.ac.uk" class="logo" title="University of Oxford"><img alt="University of Oxford Logo" src="/project/resources/images/ox_brand1_pos.gif" id="ox-logo-banner" title="University of Oxford"></a></div>
+    <h1><a style="text-decoration:none;" href="http://delius.music.ox.ac.uk/catalogue" title="DCW – Catalogue of the Works of Frederick Delius" tabindex="0">DCW</a></h1>
+    <h2><a style="text-decoration:none;" href="http://delius.music.ox.ac.uk/catalogue/" title="DCW – Catalogue of the Works of Frederick Delius" tabindex="0">Catalogue of the Works of Frederick Delius</a></h2>
+</div>
+<div id="menu" role="navigation" class="noprint"><a href="welcome.html" class="" tabindex="0">Welcome</a><a href="introduction.html" class="" tabindex="0">Introduction</a><a href="navigation.html" class="selected" tabindex="0">Catalogue</a><a href="appendix.html" class="" tabindex="0">Appendix</a><a href="about.html" class="" tabindex="0">About</a></div>
+<div id="main" role="main">
+    <div class="content_box">
+        <div class="files_list">
+            <div class="filter" role="search">
+                <div class="filter_block">
+                    <form action="" method="get" class="search" id="query_form" name="query_form">
+                        <div class="label">Keywords</div><input name="query" value="" id="query_input"><input name="itemsPerPage" value="50" type="hidden"><input name="sortby" value="date,title" type="hidden"><input name="genre" value="Instrumental music" type="hidden"><a class="help">?<span class="comment">Search is case insensitive.
+        Search terms may be combined using boolean operators. Wildcards allowed. Some examples:<br><span class="help_table"><span class="help_example"><span class="help_label">carl or nielsen</span><span class="help_value">Boolean OR (default)</span></span><span class="help_example"><span class="help_label">carl and nielsen</span><span class="help_value">Boolean AND</span></span><span class="help_example"><span class="help_label">"carl nielsen"</span><span class="help_value">Exact phrase</span></span><span class="help_example"><span class="help_label">niels*</span><span class="help_value">Match any number of characters. Finds Niels, Nielsen and Nielsson<br>
+            (use only at end of word)
+            </span></span><span class="help_example"><span class="help_label">niels?n</span><span class="help_value">Match 1 character. Finds Nielsen and Nielson, but not Nielsson</span></span></span></span></a>
+                        <div class="search_submit"><input type="submit" value="Search" id="search_submit"></div>
+                    </form>
+                    <form action="" method="get" class="search" id="year_form" name="year_form">
+                        <div class="label">Year of composition</div>
+                        <table cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                                <td style="padding-left: 0;"><input id="notbefore" name="notbefore" value="1880" onblur="setYearSlider()"></td>
+                                <td>
+                                    <div class="slider" id="year_slider"> </div>
+                                </td>
+                                <td><input id="notafter" name="notafter" value="1931" onblur="setYearSlider()"></td>
+                            </tr>
+                        </table>
+                        <div class="search_submit"><input type="submit" value="Search" id="year_submit"></div><input name="itemsPerPage" value="50" type="hidden"><input name="sortby" value="date,title" type="hidden"><input name="genre" value="Instrumental music" type="hidden"></form>
+                    <div class="genre_filter filter_block"><a class="genre_filter_row level1 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Stage%20music" title="Select genre: Stage music">Stage music</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Opera" title="Select genre: Opera"><span class="genre_indicator opera">
+               
+              </span>   Opera</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Incidental%20music" title="Select genre: Incidental music"><span class="genre_indicator incidental_music">
+               
+              </span>   Incidental music</a><a class="genre_filter_row level1 selected" href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Instrumental%20music" title="Select genre: Instrumental music">Instrumental music</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Concerto" title="Select genre: Concerto"><span class="genre_indicator concerto">
+               
+              </span>   Concerto</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Orchestral%20music" title="Select genre: Orchestral music"><span class="genre_indicator orchestral_music">
+               
+              </span>   Orchestral music</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Chamber%20music" title="Select genre: Chamber music"><span class="genre_indicator chamber_music">
+               
+              </span>   Chamber music</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Keyboard%20music" title="Select genre: Keyboard music"><span class="genre_indicator keyboard_music">
+               
+              </span>   Keyboard music</a><a class="genre_filter_row level1 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Vocal%20music" title="Select genre: Vocal music">Vocal music</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Solo%20voice%20and%20orchestra" title="Select genre: Solo voice and orchestra"><span class="genre_indicator solo_voice_and_orchestra">
+               
+              </span>   Solo voice and orchestra</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Voices%20and%20orchestra" title="Select genre: Voices and orchestra"><span class="genre_indicator voices_and_orchestra">
+               
+              </span>   Voices and orchestra</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Unaccompanied%20voices" title="Select genre: Unaccompanied voices"><span class="genre_indicator unaccompanied_voices">
+               
+              </span>   Unaccompanied voices</a><a class="genre_filter_row level2 " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Song" title="Select genre: Song"><span class="genre_indicator song">
+               
+              </span>   Song</a></div>
+                    <div class="filter_block anthologies"><a class="genre_filter_row anthology_filter " href="?page=1&amp;itemsPerPage=50&amp;sortby=date,title&amp;genre=Instrumental%20music&amp;excludeAnthologies=yes">Exclude song collections</a></div>
+                </div>
+            </div>
+            <div class="spacer">
+                <div> </div>
+            </div>
+            <div class="results">
+                <div class="nav_bar noprint">
+                    <div><strong>Found  50  files</strong>
+                        <form action="" id="sortForm" style="display:inline;float:right;"><input name="page" value="1" type="hidden"><select name="sortby" onchange="this.form.submit();return true;">
+                            <option value="null,work_number">Work number</option>
+                            <option value="null,title">Title</option>
+                            <option value="date,title">Year</option></select><input name="itemsPerPage" type="hidden" value="50"><input name="genre" type="hidden" value="Instrumental music"></form>
+                        <form action="" id="itemsPerPageForm" style="display:inline;float:right;"><input name="page" value="1" type="hidden"><select name="itemsPerPage" onchange="this.form.submit();return true;">
+                            <option value="10">10 results per page</option>
+                            <option value="20">20 results per page</option>
+                            <option value="50" selected>50 results per page</option>
+                            <option value="100">100 results per page</option>
+                            <option value="50" selected>View all results</option></select><input name="genre" type="hidden" value="Instrumental music"><input name="sortby" type="hidden" value="date,title"></form><br clear="both"></div>
+                </div>
+                <div class="filter_elements"><a class="filter_element" href="?page=1&amp;itemsPerPage=50&amp;sortby=date%2Ctitle">
+                    Genre: Instrumental music</a><a class="filter_element reset" href="?itemsPerPage=50">
+                    Reset all
+                </a><br style="clear:both"></div><a href="./document.html?doc=delius_3symphonischedichtungen.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW Coll. 2 </div>
+                            <div class="dates">1889-1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--de en--><span lang="de">3 Symphonische Dichtungen  <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en">Three Small Tone Poems <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_IASG.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 32 </div>
+                            <div class="dates">1908</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">In a Summer Garden  <span class="list_subtitle"><span><br>Rhapsody for full Orchestra</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_airanddance.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 37 </div>
+                            <div class="dates">1915</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Air and Dance  <span class="list_subtitle"><span><br>For String Orchestra</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_appalachia1896.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 28 </div>
+                            <div class="dates">1896</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Appallachia  <span class="list_subtitle"><span><br>American Rhapsody for Orchestra</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_asongbeforesunrise.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 40 </div>
+                            <div class="dates">1918</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">A Song before Sunrise  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_briggfair.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 31 </div>
+                            <div class="dates">1907</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Brigg Fair  <span class="list_subtitle"><span><br>An English Rhapsody</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_capriceelegy.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 15 </div>
+                            <div class="dates">1930</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Caprice and Elegy  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_celloconc.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 14 </div>
+                            <div class="dates">1921</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Concerto for Violoncello and Orchestra  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_danceforharpsichord.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 53 </div>
+                            <div class="dates">1919</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Keyboard music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Dance for Harpsichord  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_dancerhapsody1.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 33 </div>
+                            <div class="dates">1908-1909</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">A Dance Rhapsody [No. 1]  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_dancerhapsody2.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 38 </div>
+                            <div class="dates">1916</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">A Dance Rhapsody no. 2  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_doubleconc.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 12 </div>
+                            <div class="dates">1915</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Double Concerto for Violin, Violoncello and Orchestra  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_eventyr.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 39 </div>
+                            <div class="dates">1915-1917</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--no en--><span lang="no">Eventyr  <span class="list_subtitle"><span><br>Ballad for Orchestra</span></span></span><br><span class="alternative_language" lang="en">Once upon a Time (After Asbjørnsen's Folklore) <span class="list_subtitle"><span><br>Ballad for Orchestra</span></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_fantasticdance.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 44 </div>
+                            <div class="dates">1931</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Fantastic Dance  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_fivepianopieces.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 54 </div>
+                            <div class="dates">1922-1923</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Keyboard music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Five Piano Pieces  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_florida.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 16 </div>
+                            <div class="dates">1887</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Florida  <span class="list_subtitle"><span><br>Tropische Scenen für Orchester</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_hiawatha.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 17 </div>
+                            <div class="dates">1888</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Hiawatha  <span class="list_subtitle"><span><br>Tone-poem for orchestra</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_idylledeprintemps.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 18 </div>
+                            <div class="dates">1889</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--fr en--><span lang="fr">Idylle de Printemps  <span class="list_subtitle"><span><br>Morceau symphonique</span></span></span><br><span class="alternative_language" lang="en"> <span class="list_subtitle"><span><br>Morceau symphonique</span></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_irmelinprelude.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 43 </div>
+                            <div class="dates">1931</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list"> </div>
+                                <div class="title"><!--en--><span lang="en">Irmelin Prelude  <span class="list_subtitle">(Intermezzo from Irmelin)</span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_laquadroone.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 19 </div>
+                            <div class="dates">1889</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--fr--><span lang="fr">La Quadroone (une Rhapsodie Floridienne)  <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en"> <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_lebenstanz.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 29 </div>
+                            <div class="dates">1898-1912</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Life's Dance  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_legende.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 10 </div>
+                            <div class="dates">1892-1895</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Légende for Violin and Orchestra  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_marchecaprice.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 21 </div>
+                            <div class="dates">1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--fr--><span lang="fr">Marche Caprice  <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en"> <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_northcountrysketches.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 36 </div>
+                            <div class="dates">1913-1914</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">North Country Sketches  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_onhearingfirstcuckoo.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 35 </div>
+                            <div class="dates">1912</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">On Hearing the First Cuckoo in Spring  <span class="list_subtitle"><span><br>Introducing a Norwegian Folksong</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_overthehills.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 27 </div>
+                            <div class="dates">1893-1897</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de fr--><span lang="en">Over the Hills and Far Away  <span class="list_subtitle"><span><br>Fantasia for Orchestra</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_paaviddernesymphpoem.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 26 </div>
+                            <div class="dates">1890-1892</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--no de en fr--><span lang="no">Paa Vidderne  <span class="list_subtitle"><span><br>Symphonische Dichtung nach Henrik Ibsen</span></span></span><br><span class="alternative_language" lang="en">On the Mountains <span class="list_subtitle"><span><br>Symphonic Poem after Henrik Ibsen's Paa Vidderne</span></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_paris.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 30 </div>
+                            <div class="dates">1899-1900</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de fr--><span lang="en">Paris  <span class="list_subtitle"><span><br>A Nocturne (The Song of a great City)</span></span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_petitesuite.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 25 </div>
+                            <div class="dates">1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--fr en--><span lang="fr">Petite Suite d'Orchestre  <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en">Suite for Orchestra <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_pianoconc.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 11 </div>
+                            <div class="dates">1897-1909</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Piano Concerto in C minor  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_poemoflifeandlove.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 41 </div>
+                            <div class="dates">1918</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Poem of Life and Love  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_romancecello.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 46 </div>
+                            <div class="dates">1896</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Romance for cello and piano  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_scherzo.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 20 </div>
+                            <div class="dates">1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Scherzo  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_sonatacello.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 48 </div>
+                            <div class="dates">1916</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Sonata for violoncello and piano  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_sonatainb.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 45 </div>
+                            <div class="dates">1892</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Sonata in B major   <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_sonatano1.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 47 </div>
+                            <div class="dates">1914</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Sonata No. 1 for violin and pianoforte  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_sonatano2.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 50 </div>
+                            <div class="dates">1923</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Sonata No. 2 for violin and pianoforte  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_sonatano3.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 51 </div>
+                            <div class="dates">1930</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Sonata No. 3 for violin and pianoforte  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_songofsummer.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 42 </div>
+                            <div class="dates">1929</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en--><span lang="en">A Song of Summer  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_springmorning.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 24 </div>
+                            <div class="dates">1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Spring Morning  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_stringquartet.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 49 </div>
+                            <div class="dates">1916</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Chamber music</div> </div>
+                                <div class="title"><!--en--><span lang="en">String Quartet  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_suitedetroismorceaux.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW Coll. 1 </div>
+                            <div class="dates">1889-1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--fr--><span lang="fr">Suite de Trois Morceaux Caracteristiques   <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en"> <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_suiteviolinorchestra.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 9 </div>
+                            <div class="dates">1888-1891</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Suite for Violin and Orchestra  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_summerevening.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 22 </div>
+                            <div class="dates">1890</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Summer Evening  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_summernight.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 34 </div>
+                            <div class="dates">1911</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Summer Night on the River  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_threepreludes.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 55 </div>
+                            <div class="dates">1923</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Keyboard music</div> </div>
+                                <div class="title"><!--en--><span lang="en">Three Preludes  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_twopiecessmallorch.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW Coll. 3 </div>
+                            <div class="dates">1911-1912</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Two Pieces for Small Orchestra  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_violinconc.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 13 </div>
+                            <div class="dates">1916</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Concerto</div> </div>
+                                <div class="title"><!--en--><span lang="en">Violin Concerto  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_winternight.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 23 </div>
+                            <div class="dates">1889</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Orchestral music</div> </div>
+                                <div class="title"><!--en de--><span lang="en">Winter Night (Sleigh Ride)  <span class="list_subtitle"> </span></span><br><span> </span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a><a href="./document.html?doc=delius_zumcarnivalpolka.xml">
+                <div class="result_table workListItem">
+                    <div class="result_row">
+                        <div class="result_cell lbox cat_id list_id catalogueIDAndDates">
+                            <div class="cat_id">DCW 52 </div>
+                            <div class="dates">1885</div>
+                        </div>
+                        <div class="result_cell workInfo">
+                            <div class="info_bar">
+                                <div class="genre_list">
+                                    <div class="genre_list">Keyboard music</div> </div>
+                                <div class="title"><!--de--><span lang="de">Zum Carnival Polka  <span class="list_subtitle"> </span></span><br><span class="alternative_language" lang="en"> <span class="list_subtitle"></span></span> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div></a></div>
+        </div>
+    </div>
+</div>
+<div id="footer" role="contentinfo" style="text-align: center; height: auto; padding: 10px 20px;"><a href="http://www.ox.ac.uk" class="logo" title="University of Oxford" tabindex="0"><img alt="University of Oxford Logo" src="/project/resources/images/ox_brand1_pos.gif" id="ox-logo-footer" title="University of Oxford"></a>
+    2016 University of Oxford <br><span class="creativecommons" style="font-size: .65em;">
+  This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/3.0/" tabindex="0">Creative
+  Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License</a></span></div>
+</body>
+</html>
